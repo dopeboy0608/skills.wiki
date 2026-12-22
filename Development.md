@@ -1,6 +1,6 @@
 # Development guide
 
-How to change and test the skills in this repository. Korean version: [Development-ko](Development-ko).
+How to change and test the skills in this repository. Korean version: [Development-ko](https://github.com/dopeboy0608/skills/wiki/Development%E2%80%90ko).
 
 ## Layout
 
