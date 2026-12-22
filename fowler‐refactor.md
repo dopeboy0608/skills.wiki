@@ -4,7 +4,7 @@
 
 마틴 파울러의 *Refactoring* 카탈로그로 코드 악취를 분석합니다. `grill-me` 방식의 인터뷰로 요구사항을 파악하고, Before/After 설계가 담긴 구조화된 계획을 제안하며, 사용자의 명시적 승인 후에만 변경을 적용합니다. 기존 호출처에 대한 Breaking Change는 발생하지 않습니다.
 
-> 패턴 카탈로그 및 코드 악취 레퍼런스: [[fowler-refactor-patterns]]
+> 패턴 카탈로그 및 코드 악취 레퍼런스: [fowler-refactor-patterns](https://github.com/dopeboy0608/skills/wiki/fowler%E2%80%90refactor%E2%80%90patterns)
 
 ---
 
@@ -49,7 +49,7 @@
 
 ## Step 2 — 파울러 패턴 매핑 & 제안서 리포트
 
-[[fowler-refactor-patterns]]를 읽고 식별된 악취를 가장 적합한 패턴에 매핑한 뒤, 아래 형식의 리포트를 출력합니다.
+[fowler-refactor-patterns](https://github.com/dopeboy0608/skills/wiki/fowler%E2%80%90refactor%E2%80%90patterns)를 읽고 식별된 악취를 가장 적합한 패턴에 매핑한 뒤, 아래 형식의 리포트를 출력합니다.
 
 ````markdown
 ## 🔍 리팩터링 제안서
